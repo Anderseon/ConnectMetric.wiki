@@ -1,0 +1,4 @@
+| ID de caso | Escenario | Pasos de prueba | Resultado esperado | Resultado obtenido | Estatus | Comentarios |
+|:---  | :--- | :--- | :--- | :--- | :--- | :--- |
+| AUTH-002-Cp1 | El usuario puede ingresar <br> con un ussername y contraseña válida | 1. Ir a la pantalla de login. <br> 2. Introducir un ussername registrado válido <br> 3. Ingresar una contraseña registrada válida.<br>4. Hacer clic en botón log in | El sistema debe dirigirlo al dashboard inicial y <br>abrirle las demás opciones del navbar | --- | Pendiente. | --- |
+| AUTH-002-Cp2 | El sistema válida que el usuario esté registrado. | 1. Ir a la pantalla de login<br> 2. Introducir un ussername o contraseña no registrada  | El sistema debe mostrar un mensaje de error que indique que alguno de los dos está malo. Informar que es sensible a mayusculas | --- | Pendiente | --- |
